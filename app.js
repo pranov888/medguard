@@ -25,6 +25,7 @@
     { id: 'atorvastatin', name: 'Atorvastatin', brands: ['Lipitor'], category: 'Cardiovascular', class: 'HMG-CoA Reductase Inhibitor (Statin)' },
     { id: 'simvastatin', name: 'Simvastatin', brands: ['Zocor'], category: 'Cardiovascular', class: 'HMG-CoA Reductase Inhibitor (Statin)' },
     { id: 'clarithromycin', name: 'Clarithromycin', brands: ['Biaxin'], category: 'Antibiotic', class: 'Macrolide Antibiotic / CYP3A4 Inhibitor' },
+    { id: 'amoxicillin', name: 'Amoxicillin', brands: ['Amoxil'], category: 'Antibiotic', class: 'Penicillin Antibiotic' },
     { id: 'metformin', name: 'Metformin', brands: ['Glucophage'], category: 'Endocrine', class: 'Biguanide Antidiabetic' },
     { id: 'alcohol', name: 'Alcohol (Ethanol)', brands: ['Ethanol'], category: 'Social / Substance', class: 'CNS Depressant / Metabolic Stressor' },
     { id: 'ibuprofen', name: 'Ibuprofen', brands: ['Advil', 'Motrin'], category: 'Analgesic', class: 'Nonsteroidal Anti-inflammatory (NSAID)' },
@@ -174,6 +175,13 @@
       title: 'Suppressed Methotrexate Clearance & Bone Marrow Toxicity',
       description: 'NSAIDs compete with methotrexate for renal organic anion tubular secretion, resulting in elevated, toxic concentrations of methotrexate.',
       action: 'Do not take over-the-counter NSAIDs with high-dose methotrexate. Consult your rheumatologist or oncologist.'
+    },
+    {
+      drugs: ['amoxicillin', 'methotrexate'],
+      severity: 'major',
+      title: 'Reduced Methotrexate Clearance & Toxicity Risk',
+      description: 'Amoxicillin and other penicillins can compete with methotrexate for removal by the kidneys. Methotrexate may build up in the blood and harm the bone marrow, mouth and gut lining, or liver. The risk is higher in older adults and people with reduced kidney function.',
+      action: 'Tell your doctor or pharmacist that you take methotrexate before you start amoxicillin, or today if you already take both. They may choose another antibiotic, adjust your methotrexate, or arrange blood tests. Do not stop or skip either medicine on your own. Get medical help straight away for fever, sore throat, mouth sores, or unusual bruising or bleeding.'
     },
     {
       drugs: ['amiodarone', 'digoxin'],
